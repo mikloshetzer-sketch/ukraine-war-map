@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-11-28T18:58:53+00:00",
-  "count": 17,
+  "generated_at": "2026-11-28T22:51:29+00:00",
+  "count": 19,
   "by_event_type": {
+    "drone_attack": 14,
     "ground_clash": 1,
-    "drone_attack": 12,
     "artillery": 2,
     "missile_strike": 2
   },
   "by_source": {
-    "ukrainenow": 5,
-    "generalstaffzsu": 9,
+    "ukrainenow": 6,
+    "generalstaffzsu": 10,
     "deepstateua": 3
   },
   "by_confidence": {
-    "medium": 5,
-    "high": 12
+    "medium": 6,
+    "high": 13
   },
   "top_sectors": [
     [
       "lyman",
-      4
-    ],
-    [
-      "kostiantynivka",
-      4
+      5
     ],
     [
       "pokrovsk",
-      4
+      5
     ],
     [
       "orikhiv",
+      5
+    ],
+    [
+      "kostiantynivka",
       4
     ],
     [
@@ -40,6 +40,10 @@
     [
       "kherson",
       2
+    ],
+    [
+      "toretsk",
+      1
     ]
   ]
 }
