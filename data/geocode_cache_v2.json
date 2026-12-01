@@ -4562,5 +4562,36 @@
     ],
     "cc": "ua",
     "negative": false
+  },
+  "Egypt": {
+    "coords": [
+      37.5916534,
+      55.7391649
+    ],
+    "cc": "ru",
+    "negative": false
+  },
+  "Sanctioned Russian": {
+    "coords": null,
+    "cc": null,
+    "negative": true
+  },
+  "Russian Attack Kills Five": {
+    "coords": null,
+    "cc": null,
+    "negative": true
+  },
+  "Damages British Ambassador Residence": {
+    "coords": null,
+    "cc": null,
+    "negative": true
+  },
+  "Five": {
+    "coords": [
+      37.5927004,
+      55.7029185
+    ],
+    "cc": "ru",
+    "negative": false
   }
 }
