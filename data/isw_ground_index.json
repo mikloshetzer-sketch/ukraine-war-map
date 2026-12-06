@@ -1,7 +1,7 @@
 {
   "source": "isw_ground",
-  "generated_at_utc": "2026-12-05T13:39:36Z",
-  "started_at_utc": "2026-12-05T13:39:33Z",
+  "generated_at_utc": "2026-12-06T13:52:11Z",
+  "started_at_utc": "2026-12-06T13:51:56Z",
   "config": {
     "lookback_days": 30,
     "max_articles": 30,
