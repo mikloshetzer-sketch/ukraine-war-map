@@ -4593,5 +4593,13 @@
     ],
     "cc": "ru",
     "negative": false
+  },
+  "Patriot": {
+    "coords": [
+      35.1840855,
+      47.8018579
+    ],
+    "cc": "ua",
+    "negative": false
   }
 }
