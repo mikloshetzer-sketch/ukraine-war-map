@@ -5106,5 +5106,26 @@
   },
   "deep state": null,
   "digest": null,
-  "hades resources": null
+  "hades resources": null,
+  "ракетну": null,
+  "чуваш": {
+    "lat": 44.4459836,
+    "lon": 33.906175,
+    "display_name": "Чуваш-Голь, Орлиновский округ, Балаклавский район, Севастополь, Україна"
+  },
+  "airshow china": null,
+  "defence security": null,
+  "asia": {
+    "lat": 50.4690089,
+    "lon": 30.5161124,
+    "display_name": "Fayna Asia, 27, Волоська вулиця, Поділ, Подільський район, Київ, 04071, Україна"
+  },
+  "marder": null,
+  "кит": {
+    "lat": 50.3802725,
+    "lon": 30.4822029,
+    "display_name": "Кит, Голосіївський проспект, ВДНГ, Голосіїв, Голосіївський район, Київ, 03127, Україна"
+  },
+  "perennial autonomy": null,
+  "дрон-перехоплювач": null
 }
