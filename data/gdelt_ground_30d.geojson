@@ -1,31 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          35.1840855,
-          47.8018579
-        ]
-      },
-      "properties": {
-        "source": "gdelt_ground",
-        "kind": "ground_news",
-        "article_date": "2026-12-07",
-        "event_date": "2026-12-07",
-        "ingested_at": "2026-12-07T16:55:04Z",
-        "place": "Patriot",
-        "location_confidence": "title_chunk",
-        "candidate_score": 25,
-        "country_code": "ua",
-        "front_dist_km": null,
-        "title": "Zelensky calls for more Patriot missiles after Russian ballistic attack",
-        "text": "Zelensky calls for more Patriot missiles after Russian ballistic attack.",
-        "source_url": "https://www.azernews.az/region/268741.html",
-        "publisher_hint": "https://www.azernews.az/region/268741.html"
-      }
-    }
-  ]
+  "features": []
 }
