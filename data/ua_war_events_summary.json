@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:32:36+00:00",
+  "generated_at": "2026-12-10T06:58:18+00:00",
   "count": 22,
   "by_event_type": {
     "drone_attack": 15,
@@ -8,8 +8,8 @@
     "artillery": 1
   },
   "by_source": {
-    "deepstateua": 9,
     "generalstaffzsu": 10,
+    "deepstateua": 9,
     "ukrainenow": 3
   },
   "by_confidence": {
@@ -31,11 +31,11 @@
     ],
     [
       "kostiantynivka",
-      3
+      4
     ],
     [
       "zaporizhzhia",
-      1
+      2
     ],
     [
       "kupiansk",
