@@ -6,6 +6,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          29.24056,
+          50.7650573
+        ]
+      },
+      "properties": {
+        "id": "ukrainenow| негайно зарядіть все поки є світло ще ракети в напрямку підстанцій київщини  ми у telegram  viber| негайно зарядіть все поки є світло ще ракети в напрямку підстанцій київщини  ми у telegram  viber",
+        "source": "ukrainenow",
+        "channel": "UkraineNow",
+        "kind": "telegram",
+        "title": "‼️ Негайно зарядіть все, поки є світло: ще ракети в напрямку підстанцій Київщини ✅ Ми у Telegram | Viber",
+        "url": "https://t.me/UkraineNow/85897",
+        "published_at": "2026-12-10T21:43:10+00:00",
+        "event_type": "missile_strike",
+        "confidence": "medium",
+        "sector_hints": [],
+        "place_candidates": [
+          "Telegram",
+          "Viber",
+          "Негайно",
+          "Київщини"
+        ],
+        "matched_place": "Київщини",
+        "display_name": "Хліба Київщини, вулиця Михайла Грушевського, Центр, Малин, Малинська міська громада, Коростенський район, Житомирська область, 11601, Україна",
+        "tags": [
+          "ракет"
+        ],
+        "text": "‼️ Негайно зарядіть все, поки є світло: ще ракети в напрямку підстанцій Київщини ✅ Ми у Telegram | Viber"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           31.6666824,
           49.6243131
         ]
