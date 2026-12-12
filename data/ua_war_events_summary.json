@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12T04:17:21+00:00",
-  "count": 17,
+  "generated_at": "2026-12-12T08:50:28+00:00",
+  "count": 20,
   "by_event_type": {
     "missile_strike": 4,
-    "drone_attack": 12,
-    "ground_clash": 1
+    "drone_attack": 14,
+    "ground_clash": 2
   },
   "by_source": {
-    "deepstateua": 5,
-    "generalstaffzsu": 10,
-    "ukrainenow": 2
+    "ukrainenow": 2,
+    "generalstaffzsu": 12,
+    "deepstateua": 6
   },
   "by_confidence": {
-    "high": 15,
-    "medium": 2
+    "medium": 2,
+    "high": 18
   },
   "top_sectors": [
     [
@@ -30,15 +30,7 @@
     ],
     [
       "kherson",
-      3
-    ],
-    [
-      "kostiantynivka",
-      1
-    ],
-    [
-      "zaporizhzhia",
-      1
+      2
     ]
   ]
 }
