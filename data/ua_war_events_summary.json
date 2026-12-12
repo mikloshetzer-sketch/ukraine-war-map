@@ -1,36 +1,40 @@
 {
-  "generated_at": "2026-12-12T08:50:28+00:00",
-  "count": 20,
+  "generated_at": "2026-12-12T20:50:58+00:00",
+  "count": 25,
   "by_event_type": {
-    "missile_strike": 4,
-    "drone_attack": 14,
-    "ground_clash": 2
+    "drone_attack": 17,
+    "ground_clash": 3,
+    "missile_strike": 5
   },
   "by_source": {
-    "ukrainenow": 2,
-    "generalstaffzsu": 12,
-    "deepstateua": 6
+    "generalstaffzsu": 15,
+    "deepstateua": 8,
+    "ukrainenow": 2
   },
   "by_confidence": {
-    "medium": 2,
-    "high": 18
+    "high": 23,
+    "medium": 2
   },
   "top_sectors": [
     [
-      "lyman",
-      4
+      "pokrovsk",
+      6
     ],
     [
-      "pokrovsk",
-      4
+      "lyman",
+      5
     ],
     [
       "orikhiv",
-      4
+      5
+    ],
+    [
+      "zaporizhzhia",
+      1
     ],
     [
       "kherson",
-      2
+      1
     ]
   ]
 }
