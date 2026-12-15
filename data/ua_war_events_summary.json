@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-15T08:43:31+00:00",
-  "count": 17,
+  "generated_at": "2026-12-15T13:20:53+00:00",
+  "count": 18,
   "by_event_type": {
+    "missile_strike": 6,
     "drone_attack": 11,
-    "missile_strike": 5,
     "artillery": 1
   },
   "by_source": {
-    "generalstaffzsu": 11,
-    "deepstateua": 6
+    "deepstateua": 6,
+    "generalstaffzsu": 12
   },
   "by_confidence": {
-    "high": 17
+    "high": 18
   },
   "top_sectors": [
     [
@@ -25,6 +25,10 @@
     [
       "orikhiv",
       4
+    ],
+    [
+      "toretsk",
+      1
     ],
     [
       "kherson",
