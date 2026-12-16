@@ -4601,5 +4601,34 @@
     ],
     "cc": "ua",
     "negative": false
+  },
+  "Race": {
+    "coords": [
+      30.7311738,
+      46.426841
+    ],
+    "cc": "ua",
+    "negative": false
+  },
+  "Future": {
+    "coords": [
+      37.6414965,
+      55.8421659
+    ],
+    "cc": "ru",
+    "negative": false
+  },
+  "General": {
+    "coords": [
+      20.508918,
+      54.7349703
+    ],
+    "cc": "ru",
+    "negative": false
+  },
+  "Next UN Secretary": {
+    "coords": null,
+    "cc": null,
+    "negative": true
   }
 }
