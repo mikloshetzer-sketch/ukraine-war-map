@@ -1,31 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.7311738,
-          46.426841
-        ]
-      },
-      "properties": {
-        "source": "gdelt_ground",
-        "kind": "ground_news",
-        "article_date": "2026-12-16",
-        "event_date": "2026-12-16",
-        "ingested_at": "2026-12-16T01:05:35Z",
-        "place": "Race",
-        "location_confidence": "title_chunk",
-        "candidate_score": 25,
-        "country_code": "ua",
-        "front_dist_km": null,
-        "title": "Race for Next UN Secretary - General and Battle for its Future",
-        "text": "Race for Next UN Secretary - General and Battle for its Future.",
-        "source_url": "https://thenewsnigeria.com.ng/2026/12/13/race-for-next-un-secretary-general-and-battle-for-its-future/",
-        "publisher_hint": "https://thenewsnigeria.com.ng/2026/12/13/race-for-next-un-secretary-general-and-battle-for-its-future/"
-      }
-    }
-  ]
+  "features": []
 }
