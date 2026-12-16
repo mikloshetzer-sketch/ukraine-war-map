@@ -1,7 +1,7 @@
 {
   "source": "isw_ground",
-  "generated_at_utc": "2026-12-16T00:39:40Z",
-  "started_at_utc": "2026-12-16T00:39:34Z",
+  "generated_at_utc": "2026-12-16T15:34:58Z",
+  "started_at_utc": "2026-12-16T15:34:54Z",
   "config": {
     "lookback_days": 30,
     "max_articles": 30,
@@ -36,7 +36,7 @@
     "geocode_new_fail": 0,
     "geocode_calls_this_run": 0,
     "rejected_before_geocode": 0,
-    "cache_entries_total": 761
+    "cache_entries_total": 765
   },
   "files": {
     "latest": "data/isw_ground_latest.geojson",
