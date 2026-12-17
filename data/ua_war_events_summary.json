@@ -1,20 +1,19 @@
 {
-  "generated_at": "2026-12-17T11:45:04+00:00",
-  "count": 11,
+  "generated_at": "2026-12-17T17:14:47+00:00",
+  "count": 13,
   "by_event_type": {
-    "ground_clash": 3,
-    "drone_attack": 6,
-    "missile_strike": 1,
-    "artillery": 1
+    "drone_attack": 8,
+    "missile_strike": 2,
+    "ground_clash": 3
   },
   "by_source": {
-    "generalstaffzsu": 4,
-    "ukrainenow": 5,
+    "ukrainenow": 6,
+    "generalstaffzsu": 5,
     "deepstateua": 2
   },
   "by_confidence": {
-    "high": 6,
-    "medium": 5
+    "medium": 6,
+    "high": 7
   },
   "top_sectors": [
     [
@@ -28,6 +27,10 @@
     [
       "orikhiv",
       2
+    ],
+    [
+      "zaporizhzhia",
+      1
     ]
   ]
 }
