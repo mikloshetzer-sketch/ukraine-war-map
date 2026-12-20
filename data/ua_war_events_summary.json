@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-20T16:11:55+00:00",
+  "generated_at": "2026-12-20T20:36:37+00:00",
   "count": 20,
   "by_event_type": {
-    "missile_strike": 4,
-    "drone_attack": 14,
+    "missile_strike": 5,
+    "drone_attack": 13,
     "artillery": 1,
     "airstrike": 1
   },
   "by_source": {
-    "generalstaffzsu": 13,
     "ukrainenow": 4,
-    "deepstateua": 3
+    "generalstaffzsu": 14,
+    "deepstateua": 2
   },
   "by_confidence": {
-    "high": 16,
-    "medium": 4
+    "medium": 4,
+    "high": 16
   },
   "top_sectors": [
     [
