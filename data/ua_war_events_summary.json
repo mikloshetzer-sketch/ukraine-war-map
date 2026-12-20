@@ -1,19 +1,20 @@
 {
-  "generated_at": "2026-12-20T10:54:26+00:00",
-  "count": 22,
+  "generated_at": "2026-12-20T16:11:55+00:00",
+  "count": 20,
   "by_event_type": {
-    "airstrike": 1,
-    "drone_attack": 17,
-    "missile_strike": 4
+    "missile_strike": 4,
+    "drone_attack": 14,
+    "artillery": 1,
+    "airstrike": 1
   },
   "by_source": {
-    "ukrainenow": 6,
     "generalstaffzsu": 13,
+    "ukrainenow": 4,
     "deepstateua": 3
   },
   "by_confidence": {
-    "medium": 6,
-    "high": 16
+    "high": 16,
+    "medium": 4
   },
   "top_sectors": [
     [
@@ -27,6 +28,10 @@
     [
       "orikhiv",
       6
+    ],
+    [
+      "zaporizhzhia",
+      1
     ],
     [
       "kherson",
