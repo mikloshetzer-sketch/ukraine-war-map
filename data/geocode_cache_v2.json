@@ -4630,5 +4630,18 @@
     "coords": null,
     "cc": null,
     "negative": true
+  },
+  "Ukrainian Attack Kills Three": {
+    "coords": null,
+    "cc": null,
+    "negative": true
+  },
+  "Russia Arctic": {
+    "coords": [
+      48.3100328,
+      54.2425817
+    ],
+    "cc": "ru",
+    "negative": false
   }
 }
