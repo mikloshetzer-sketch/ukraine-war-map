@@ -1,31 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          48.3100328,
-          54.2425817
-        ]
-      },
-      "properties": {
-        "source": "gdelt_ground",
-        "kind": "ground_news",
-        "article_date": "2026-12-20",
-        "event_date": "2026-12-20",
-        "ingested_at": "2026-12-20T10:46:33Z",
-        "place": "Russia Arctic",
-        "location_confidence": "title_chunk",
-        "candidate_score": 25,
-        "country_code": "ru",
-        "front_dist_km": null,
-        "title": "Ukraine launches drone attack on Russia Arctic zone",
-        "text": "Ukraine launches drone attack on Russia Arctic zone.",
-        "source_url": "https://en.apa.az/cis-countries/ukraine-launches-drone-attack-on-russias-arctic-zone-542827",
-        "publisher_hint": "https://en.apa.az/cis-countries/ukraine-launches-drone-attack-on-russias-arctic-zone-542827"
-      }
-    }
-  ]
+  "features": []
 }
