@@ -1,9 +1,6 @@
 {
-  "gained_centroid": [
-    36.16129,
-    47.77131
-  ],
+  "gained_centroid": null,
   "lost_centroid": null,
-  "date": "2026-12-20",
-  "vs_date": "2026-12-19"
+  "date": "2026-12-21",
+  "vs_date": "2026-12-20"
 }
