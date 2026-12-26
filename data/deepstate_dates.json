@@ -4463,5 +4463,10 @@
     "date": "2026-12-25",
     "name": "deepstatemap_data_20261225.geojson",
     "raw": "./data/deepstatemap_data_20261225.geojson"
+  },
+  {
+    "date": "2026-12-26",
+    "name": "deepstatemap_data_20261226.geojson",
+    "raw": "./data/deepstatemap_data_20261226.geojson"
   }
 ]
