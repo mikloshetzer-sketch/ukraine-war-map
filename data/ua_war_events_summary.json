@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-26T11:45:24+00:00",
-  "count": 19,
+  "generated_at": "2026-12-26T16:52:34+00:00",
+  "count": 21,
   "by_event_type": {
-    "artillery": 2,
-    "drone_attack": 13,
-    "missile_strike": 4
+    "drone_attack": 14,
+    "missile_strike": 5,
+    "artillery": 2
   },
   "by_source": {
-    "deepstateua": 10,
-    "generalstaffzsu": 7,
-    "ukrainenow": 2
+    "generalstaffzsu": 8,
+    "ukrainenow": 3,
+    "deepstateua": 10
   },
   "by_confidence": {
-    "high": 17,
-    "medium": 2
+    "high": 18,
+    "medium": 3
   },
   "top_sectors": [
     [
@@ -30,7 +30,7 @@
     ],
     [
       "kherson",
-      2
+      3
     ]
   ]
 }
