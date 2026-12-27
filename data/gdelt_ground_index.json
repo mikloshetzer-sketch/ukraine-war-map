@@ -1,7 +1,7 @@
 {
   "source": "gdelt_ground",
-  "generated_at_utc": "2026-12-26T11:38:24Z",
-  "started_at_utc": "2026-12-26T11:38:01Z",
+  "generated_at_utc": "2026-12-27T11:45:03Z",
+  "started_at_utc": "2026-12-27T11:44:36Z",
   "config": {
     "lookback_days": 30,
     "latest_window_days": 1,
@@ -43,20 +43,26 @@
     "collect_debug": {
       "queries_total": 3,
       "queries_with_response": 1,
-      "items_before_filters": 0,
-      "items_with_date": 0,
-      "items_in_lookback_window": 0,
-      "items_keyword_matched": 0,
+      "items_before_filters": 80,
+      "items_with_date": 80,
+      "items_in_lookback_window": 80,
+      "items_keyword_matched": 2,
       "items_action_matched": 0,
       "items_after_dedup": 0,
       "parser_debug": [
         {
-          "query": "(\"Pokrovsk\" OR \"Toretsk\" OR \"Chasiv Yar\" OR \"Kupiansk\" OR \"Lyman\" OR \"Vovchansk\" OR \"Orikhiv\") AND (attack OR fighting OR assault)",
-          "parse_ok": false,
-          "root_tag": "",
-          "channel_found": false,
-          "item_count_raw": 0,
-          "sample_date_fields": []
+          "query": "\"Ukraine\" AND (attack OR assault OR advance OR fighting OR clashes)",
+          "parse_ok": true,
+          "root_tag": "rss",
+          "channel_found": true,
+          "item_count_raw": 80,
+          "sample_date_fields": [
+            "27 Dec 2026 10:45:00 +0000",
+            "27 Dec 2026 10:45:00 +0000",
+            "27 Dec 2026 10:45:00 +0000",
+            "27 Dec 2026 10:45:00 +0000",
+            "27 Dec 2026 10:45:00 +0000"
+          ]
         }
       ]
     }
