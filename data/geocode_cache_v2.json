@@ -4643,5 +4643,34 @@
     ],
     "cc": "ru",
     "negative": false
+  },
+  "Armee": {
+    "coords": [
+      37.6139176,
+      55.7828141
+    ],
+    "cc": "ru",
+    "negative": false
+  },
+  "Donezk": {
+    "coords": [
+      37.8022822,
+      48.015799
+    ],
+    "cc": "ua",
+    "negative": false
+  },
+  "Putins": {
+    "coords": [
+      38.2047592,
+      44.4220236
+    ],
+    "cc": "ru",
+    "negative": false
+  },
+  "Frontkarten": {
+    "coords": null,
+    "cc": null,
+    "negative": true
   }
 }
