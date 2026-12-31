@@ -1,7 +1,7 @@
 {
   "source": "gdelt_ground",
-  "generated_at_utc": "2026-12-30T12:46:43Z",
-  "started_at_utc": "2026-12-30T12:46:19Z",
+  "generated_at_utc": "2026-12-31T13:01:20Z",
+  "started_at_utc": "2026-12-31T13:00:45Z",
   "config": {
     "lookback_days": 30,
     "latest_window_days": 1,
